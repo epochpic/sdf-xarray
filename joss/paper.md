@@ -103,7 +103,7 @@ import sdf_xarray as sdfxr
 
 # Opens a single-file dataset
 ds = sdfxr.open_dataset("0010.sdf")
-ds = ds.epoch.rescale_coords(1e6, "µm", ["X_Grid_mid", "Y_Grid_mid"])
+ds = ds.epoch.rescale_coords("µm", ["X_Grid_mid", "Y_Grid_mid"], 1e6)
 
 ds["Electric_Field_Ey"].epoch.plot()
 ```
@@ -119,8 +119,8 @@ import sdf_xarray as sdfxr
 
 # Opens a multi-file dataset using globs or a list of paths
 ds = sdfxr.open_mfdataset("*.sdf")
-ds = ds.epoch.rescale_coords(1e15, "fs", "time")
-ds = ds.epoch.rescale_coords(1e6, "µm", ["X_Grid_mid", "Y_Grid_mid"])
+ds = ds.epoch.rescale_coords("fs", "time")
+ds = ds.epoch.rescale_coords("µm", ["X_Grid_mid", "Y_Grid_mid"], 1e6)
 
 anim = ds["Electric_Field_Ey"].epoch.animate()
 ```

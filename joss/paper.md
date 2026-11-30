@@ -84,10 +84,10 @@ For multi-file datasets, `sdf-xarray` aggregates data along a time dimension der
 EPOCH outputs all data in base International System (SI) units. It can be convenient to convert these units when handling coordinate data; to that end a custom function was developed and an example can be found below:
 
 ```python
-# Convert the time to femtoseconds
-ds = ds.epoch.rescale_coords(1e15, "fs", "time")
 # Convert the x and y coords to microns
-ds = ds.epoch.rescale_coords(1e6, "µm", ["X_Grid_mid", "Y_Grid_mid"])
+ds = ds.epoch.rescale_coords("µm", ["X_Grid_mid", "Y_Grid_mid"], 1e6)
+# Convert the time to femtoseconds automatically using pint
+ds = ds.epoch.rescale_coords("fs", "time")
 ```
 
 This is often used in conjunction with generating plots and animations.

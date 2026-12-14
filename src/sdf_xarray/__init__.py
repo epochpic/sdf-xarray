@@ -1136,7 +1136,7 @@ class SDFPreprocess:
             self.job_id = ds.attrs["jobid1"]
 
         if self.job_id != ds.attrs["jobid1"]:
-            raise ValueError(
+            raise UserWarning(
                 f"Mismatching job ids (got {ds.attrs['jobid1']}, expected {self.job_id})"
             )
 

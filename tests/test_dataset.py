@@ -342,7 +342,7 @@ def test_resolve_paths_from_path_list_non_sdf_files():
     ],
 )
 def test_erroring_on_mismatched_jobid_files(xrlib, params):
-    with pytest.raises(ValueError):  # noqa: PT011
+    with pytest.raises(UserWarning):
         xrlib.open_mfdataset(paths=TEST_MISMATCHED_FILES_DIR.glob("*.sdf"), **params)
 
 

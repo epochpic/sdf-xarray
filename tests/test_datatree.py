@@ -298,7 +298,7 @@ def test_datatree_open_mfdatatree_data_vars_separate_times_multiple_times_keep_p
 
 
 def test_datatree_erroring_on_mismatched_jobid_files():
-    with pytest.raises(ValueError):  # noqa: PT011
+    with pytest.raises(UserWarning):
         sdfxr.open_mfdatatree(TEST_MISMATCHED_FILES_DIR.glob("*.sdf"))
 
 

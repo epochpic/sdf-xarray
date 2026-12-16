@@ -174,10 +174,10 @@ use `probe_names=["Front_Electron_Probe", "Back_Electron_Probe"]`.
 Failing to do so will result in dimension name conflicts.
 ```
 
-By default, particle data isn't kept as it takes up a lot of space.
-Pass `keep_particles=True` as a keyword argument to
-<project:#sdf_xarray.open_dataset> (for single files) or <project:#sdf_xarray.open_mfdataset> (for
-multiple files).
+By default, particle variables (positions, momenta, weights and probe data)
+are not loaded in. Pass `keep_particles=True` as a keyword argument
+to <project:#sdf_xarray.open_dataset> (for single files) or 
+<project:#sdf_xarray.open_mfdataset> (for multiple files).
 
 ```{code-cell} ipython3
 import sdf_xarray as sdfxr

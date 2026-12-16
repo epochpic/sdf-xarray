@@ -300,7 +300,7 @@ def open_dataset(
     drop_variables
         A list of variables to drop from the dataset
     keep_particles
-        If ``True``, also load particle data (this may use a lot of memory!)
+        If ``True``, also load particle data
     probe_names
         List of EPOCH probe names
 
@@ -359,7 +359,7 @@ def open_mfdataset(
         If ``True``, create separate time dimensions for variables defined at
         different output frequencies
     keep_particles
-        If ``True``, also load particle data (this may use a lot of memory!)
+        If ``True``, also load particle data
     probe_names
         List of EPOCH probe names
     data_vars
@@ -480,7 +480,7 @@ def open_datatree(
     drop_variables
         A list of variables to drop from the dataset
     keep_particles
-        If ``True``, also load particle data (this may use a lot of memory!)
+        If ``True``, also load particle data
     probe_names
         List of EPOCH probe names
     deck_path
@@ -570,7 +570,7 @@ def open_mfdatatree(
         If ``True``, create separate time dimensions for variables defined at
         different output frequencies
     keep_particles
-        If ``True``, also load particle data (this may use a lot of memory!)
+        If ``True``, also load particle data
     probe_names
         List of EPOCH probe names
     data_vars

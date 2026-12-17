@@ -17,7 +17,7 @@ authors:
     orcid: 0000-0003-3092-1858
     equal-contrib: true
     affiliation: 1
-  - name: Liam Pattinson
+  - name: Ruth Pattinson
     orcid: 0000-0001-8604-6904
     affiliation: 1
   - name: Shaun Doherty

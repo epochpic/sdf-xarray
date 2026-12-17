@@ -97,6 +97,6 @@ def fetch_dataset(
             cache_path,
             save_path / dataset_name,
         )
-        return move(cache_path, save_path / dataset_name)
+        return Path(move(cache_path, save_path / dataset_name))
 
     return cache_path

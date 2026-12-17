@@ -88,7 +88,6 @@ def fetch_dataset(
         datasets.fetch(
             f"{dataset_name}.zip",
             processor=pooch.Unzip(extract_dir="."),
-            progressbar=True,
         )
 
     if save_path is not None:
